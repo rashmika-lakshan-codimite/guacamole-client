@@ -1,9 +1,9 @@
 {
 
-    "guacamoleVersion" : "1.2.0",
+    "guacamoleVersion" : "1.5.0",
 
     "name"      : "SQLServer Authentication",
-    "namespace" : "guac-sqlserver",
+    "namespace" : "sqlserver",
 
     "authProviders" : [
         "org.apache.guacamole.auth.sqlserver.SQLServerAuthenticationProvider",
@@ -19,12 +19,16 @@
     ],
 
     "translations" : [
+        "translations/ca.json",
         "translations/de.json",
         "translations/en.json",
         "translations/es.json",
         "translations/fr.json",
         "translations/ja.json",
-        "translations/ru.json"
+        "translations/ko.json",
+        "translations/pt.json",
+        "translations/ru.json",
+        "translations/zh.json"
     ]
 
 }
